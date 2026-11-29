@@ -1,1 +1,5 @@
-The requested file reference is not currently visible. Use files.search or files.list to rediscover the file, then retry with a returned ref_id or file_id.
+Model,Condition,Challenge ham examples,False positives,Challenge FPR
+TF-IDF,Default,30,0,0.0
+TF-IDF,Adjusted,30,3,0.1
+Sentence-BERT,Default,30,0,0.0
+Sentence-BERT,Adjusted,30,0,0.0
